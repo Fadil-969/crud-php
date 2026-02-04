@@ -1,7 +1,12 @@
 <?php
 session_start();
 include "conf/conn.php";
+if(isset($_SESSION['id_admin'])==0){
+echo '<script>alert("Anda Harus Login Terlebih Dahulu !!!");
+window.location.href="pages/login.php"</script>';
+}else{
 ?>
+<?php } ?>
 <!DOCTYPE html>
 <html>
 <head>
